@@ -5,3 +5,4 @@ Assignment Journals:
 * [Passive Recon](https://github.com/Sguinther/sec335TechJournal/wiki/Passive-Recon)
 * [Host Discovery](https://github.com/Sguinther/sec335TechJournal/wiki/Activity-2.1-host-discovery)
 * [nmap](https://github.com/Sguinther/sec335TechJournal/wiki/NMAP)
+* [4.1 Cupcake](https://github.com/Sguinther/sec335TechJournal/wiki/4.1-Cupcake)
