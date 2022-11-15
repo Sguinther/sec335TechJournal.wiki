@@ -47,3 +47,4 @@ Since the target machine is windows (nmap scan) I tried ssh Administrator@10.0.5
 
 ![tj3](https://user-images.githubusercontent.com/65420134/201975937-12b15889-54c0-4608-a953-88884551c4c9.PNG)
 
+![tj22](https://user-images.githubusercontent.com/65420134/201978003-e81aa985-863b-4516-9185-7169278dc4da.PNG)
